@@ -9,12 +9,12 @@ const usersDB = {
   setUsers: function (data) { this.users = data }
 };
 // main index page
-router.get("^/$|/index(.html)?", checkEnv, (req, res) => { 
+router.get(["/", "/index{.html}"], checkEnv, (req, res) => { 
   const noUser = (usersDB.users.length === 0) ? true : false;
   res.render("index", { title: "index", noUser: noUser, version: pjson.version });
   }); 
 //Login Page
-  router.get("/login(.html)?", alreadyLoggedIn, (req, res) => {
+  router.get("/login{.html}", alreadyLoggedIn, (req, res) => {
     // Set security headers
     res.set({
         'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
@@ -42,15 +42,15 @@ router.get("^/$|/index(.html)?", checkEnv, (req, res) => {
     }
   });
   //Login Page
-  router.get("/licence(.html)?", (req, res) => {
+  router.get("/licence{.html}", (req, res) => {
     res.render("licence", { title: "Licence" , version: pjson.version });
   });
   //mainz Page
-    router.get("/mainz(.html)?", (req, res) => {
+    router.get("/mainz{.html}", (req, res) => {
       res.render("mainz", { title: "main loading" , version: pjson.version });
     });
   //noAPI Page
-  router.get("/noapi(.html)?", (req, res) => {
+  router.get("/noapi{.html}", (req, res) => {
     res.render("noapi", { title: "Api ?" , version: pjson.version });
   });
 

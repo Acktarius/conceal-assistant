@@ -62,7 +62,7 @@ app.use('/refresh', require('./routes/refresh')) //offers the option to recreate
 
 app.post("/register", registerController.handleNewUser);
 
-app.post("/login(.html)?", checkOs, infOSp, authController.handleLogin);
+app.post("/login{.html}", checkOs, infOSp, authController.handleLogin);
 //Any route below that will require access Token AND an OS check = Linux
 
 //Main page handling
@@ -70,7 +70,7 @@ app.post("/login(.html)?", checkOs, infOSp, authController.handleLogin);
 app.get("/main", verifyJWT, renderG.main);
 
 //hash JSON
-app.get("/hash(.html)?", verifyJWT, cors(corsOptions), handleHash);
+app.get("/hash{.html}", verifyJWT, cors(corsOptions), handleHash);
 
   //miner Deactivation handling
   app.get("/minerd", verifyJWT, renderG.minerD);
