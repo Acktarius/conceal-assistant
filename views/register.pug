@@ -19,7 +19,8 @@ block layout-content
             div
             br
             label(for="pwd") Password : 
-            input(type="password" id="pwd" name="pwd" required)
+            input(type="password" id="pwd" name="pwd" required minlength="8" title="Minimum 8 characters, with upper/lower case, number and special character")
+            div#pwd-hint
             div
             br
             button(type="submit") Register
@@ -39,3 +40,15 @@ block layout-content
     })
     (); 
     )
+  script.
+    (function() {
+      var pwd = document.getElementById('pwd');
+      var hint = document.getElementById('pwd-hint');
+      if (!pwd || !hint) return;
+      pwd.addEventListener('input', function() {
+        var v = pwd.value;
+        var ok = v.length >= 8 && /[a-z]/.test(v) && /[A-Z]/.test(v) && /[0-9]/.test(v) && /[^A-Za-z0-9]/.test(v);
+        hint.textContent = v.length === 0 ? '' : (ok ? 'Looks good' : 'Needs 8+ chars, upper/lower case, number and special character');
+        hint.style.color = ok ? 'green' : 'red';
+      });
+    })();

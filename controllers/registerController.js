@@ -11,6 +11,15 @@ const bcrypt = require("bcrypt")
 
 const { logEvents } = require("../middleware/logEvents")
 
+const validatePassword = (pwd) => {
+  if (pwd.length < 8) return "Password must be at least 8 characters."
+  if (!/[a-z]/.test(pwd)) return "Password must contain a lowercase letter."
+  if (!/[A-Z]/.test(pwd)) return "Password must contain an uppercase letter."
+  if (!/[0-9]/.test(pwd)) return "Password must contain a number."
+  if (!/[^A-Za-z0-9]/.test(pwd)) return "Password must contain a special character."
+  return null
+}
+
 const handleNewUser = async (req, res) => {
   // Set security headers
   res.set({
@@ -22,6 +31,8 @@ const handleNewUser = async (req, res) => {
 
   const { user, pwd } = req.body
   if (!user || !pwd) return res.status(400).json({ message: "Username and password are required." })
+  const pwdError = validatePassword(pwd)
+  if (pwdError) return res.status(400).render("register", { erreur: pwdError })
   //check for duplicate in the db
   const duplicate = usersDB.users.find((person) => person.username === user)
   if (duplicate)
