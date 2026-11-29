@@ -12,7 +12,7 @@ const bcrypt = require("bcrypt")
 const { logEvents } = require("../middleware/logEvents")
 
 const validatePassword = (pwd) => {
-  if (pwd.length < 12) return "Password must be at least 12 characters."
+  if (pwd.length < 8) return "Password must be at least 8 characters."
   if (!/[a-z]/.test(pwd)) return "Password must contain a lowercase letter."
   if (!/[A-Z]/.test(pwd)) return "Password must contain an uppercase letter."
   if (!/[0-9]/.test(pwd)) return "Password must contain a number."
