@@ -1,7 +1,6 @@
 //Copyright © 2022-2025, @Acktarius, All Rights Reserved
 const express = require("express")
 const router = express.Router()
-const { checkEnv } = require("../middleware/checkEnv")
 const { alreadyLoggedIn } = require("../controllers/alreadyLoggedIn")
 const pjson = require("pjson")
 const usersDB = {
@@ -11,7 +10,7 @@ const usersDB = {
   },
 }
 // main index page
-router.get(["/", "/index{.html}"], checkEnv, (req, res) => {
+router.get(["/", "/index{.html}"], (req, res) => {
   const noUser = usersDB.users.length === 0 ? true : false
   res.render("index", { title: "index", noUser: noUser, version: pjson.version })
 })

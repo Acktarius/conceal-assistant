@@ -5,8 +5,6 @@ const usersDB = {
     this.users = data
   },
 }
-require("dotenv").config()
-
 const bcrypt = require("bcrypt")
 const jwt = require("jsonwebtoken")
 const fsPromises = require("node:fs").promises

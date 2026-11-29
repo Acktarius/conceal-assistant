@@ -1,8 +1,8 @@
 //Copyright © 2022-2024, @Acktarius, All Rights Reserved
 // server.js
 
-//Load environment variable
-require("dotenv").config()
+const { ensureEnv } = require("./middleware/ensureEnv")
+ensureEnv()
 
 //Required External Modules
 const express = require("express")

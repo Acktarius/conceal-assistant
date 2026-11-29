@@ -5,7 +5,6 @@ const usersDB = {
     this.users = data
   },
 }
-require("dotenv").config()
 const fsPromises = require("node:fs").promises
 const path = require("node:path")
 const bcrypt = require("bcrypt")

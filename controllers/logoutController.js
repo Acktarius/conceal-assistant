@@ -10,8 +10,6 @@ const minersDB = {
     this.users = data
   },
 }
-require("dotenv").config()
-
 const fs = require("node:fs")
 const fsPromises = require("node:fs").promises
 const path = require("node:path")
