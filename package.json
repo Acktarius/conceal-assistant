@@ -19,7 +19,11 @@
     "start": "node server.js",
     "assistant": "nodemon server.js",
     "electron": "electron ./electron/main.js",
-    "compact": "concurrently \"npm run assistant\" \"npm run electron\""
+    "compact": "concurrently \"npm run assistant\" \"npm run electron\"",
+    "lint": "biome check .",
+    "lint:fix": "biome check . --write",
+    "format": "biome format .",
+    "format:fix": "biome format --write ."
   },
   "keywords": [
     "Conceal",
@@ -58,6 +62,7 @@
   },
   "homepage": "https://github.com/Acktarius/conceal-assistant#readme",
   "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
     "concurrently": "^10.0.7",
     "electron": "^29.2.0"
   },

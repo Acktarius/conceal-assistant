@@ -11,10 +11,10 @@ Replace the Goals, Status table, and Slices below with this project's plan. Keep
 
 ## Status
 
-| # | Done | Slice | Note |
-| --- | --- | --- | --- |
-| 0 | ⬜ | First verified slice | example — replace |
-| 1 | ⬜ | Second slice | |
+| #   | Done | Slice                | Note              |
+| --- | ---- | -------------------- | ----------------- |
+| 0   | ⬜   | First verified slice | example — replace |
+| 1   | ⬜   | Second slice         |                   |
 
 ## Slices
 

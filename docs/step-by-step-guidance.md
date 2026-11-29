@@ -13,11 +13,11 @@ User phrases like:
 
 ## Agent behavior
 
-| Do | Don’t |
-|----|--------|
-| One numbered step per message | Full runbooks in one reply |
-| Wait for `go` / `done` / `ok` / `continue` or pasted output | Assume readiness for step N+1 |
-| Brief read of pasted output, then next step | Extra “optional” steps in the same message |
+| Do                                                          | Don’t                                      |
+| ----------------------------------------------------------- | ------------------------------------------ |
+| One numbered step per message                               | Full runbooks in one reply                 |
+| Wait for `go` / `done` / `ok` / `continue` or pasted output | Assume readiness for step N+1              |
+| Brief read of pasted output, then next step                 | Extra “optional” steps in the same message |
 
 ## Continue tokens
 

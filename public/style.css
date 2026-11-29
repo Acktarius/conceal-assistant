@@ -1,8 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap'); 
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
 
 :root {
-  --ui-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.06),
-    0 4px 5px 0 rgba(0, 0, 0, 0.06), 0 1px 10px 0 rgba(0, 0, 0, 0.08);
+  --ui-shadow:
+    0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 4px 5px 0 rgba(0, 0, 0, 0.06),
+    0 1px 10px 0 rgba(0, 0, 0, 0.08);
   fill: rgba(0, 0, 0, 0.54);
   --ui-shadow-border: 1px solid rgba(0, 0, 0, 0.14);
   --padding: 0.5rem;
@@ -16,8 +17,7 @@
 
 html,
 body,
-#root
-     {
+#root {
   height: 100%;
   width: 100%;
 }
@@ -28,28 +28,34 @@ html {
 body {
   margin: 0;
   padding: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
-  background: #343A40;
+  background: #343a40;
 }
 section,
-  sectionM {
+sectionM {
   height: 100vh;
   width: 21.5rem;
   overflow: hidden;
   scroll-snap-align: start;
   scroll-snap-stop: always;
   /*scroll-margin-top: 1rem;*/
-  border-top: 1px solid rgba(255,255,255,0.25);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 sectionM {
   height: 55vh;
 }
 
-h1,.h1, h2, h3,.h3, h4,.h4 {
+h1,
+.h1,
+h2,
+h3,
+.h3,
+h4,
+.h4 {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
   text-transform: uppercase;
   padding: 0;
@@ -58,7 +64,7 @@ h1,.h1, h2, h3,.h3, h4,.h4 {
 
 h1,
 h2 {
-  color: #868BA1;
+  color: #868ba1;
 }
 .h2 {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
@@ -68,7 +74,8 @@ h3,
 .h3 {
   color: #23ec09;
 }
-h31, h32 {
+h31,
+h32 {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
   text-transform: uppercase;
   padding: 0;
@@ -79,7 +86,9 @@ h31 {
   color: #007bff;
 }
 h4,
-.h4, h8, h32 {
+.h4,
+h8,
+h32 {
   color: #cf332a;
 }
 
@@ -96,9 +105,10 @@ label {
   padding: 0;
   margin: 0;
 
-  color: #868BA1;
+  color: #868ba1;
 }
-h51, .h51 {
+h51,
+.h51 {
   font-family: "Helvetica", sans-serif;
   font-size: 1rem;
   padding: 0;
@@ -112,12 +122,12 @@ h8 {
   padding: 0;
   margin: 0;
 }
-input[type=text] {
+input[type="text"] {
   font-family: "Helvetica", sans-serif;
   min-width: 1rem;
   color: #252a2e;
   background-color: #88837a;
-  border: 0.1rem solid #868BA1;
+  border: 0.1rem solid #868ba1;
   -webkit-transition: 0.3s;
   transition: 0.3s;
   font-size: 0.9rem;
@@ -125,15 +135,15 @@ input[type=text] {
   margin: 0.1rem;
   outline: none;
 }
-input[type=text]:focus {
-  outline: 0.05rem solid #A50;
+input[type="text"]:focus {
+  outline: 0.05rem solid #a50;
 }
-input[type=password] {
+input[type="password"] {
   font-family: "Helvetica", sans-serif;
   min-width: 3rem;
   color: #252a2e;
   background-color: #88837a;
-  border: 0.1rem solid #868BA1;
+  border: 0.1rem solid #868ba1;
   -webkit-transition: 0.3s;
   transition: 0.3s;
   font-size: 0.9rem;
@@ -141,8 +151,8 @@ input[type=password] {
   margin: 0.1rem;
   outline: none;
 }
-input[type=password]:focus {
-  outline: 0.05rem solid #FFA500;
+input[type="password"]:focus {
+  outline: 0.05rem solid #ffa500;
 }
 
 a {
@@ -151,25 +161,26 @@ a {
   user-select: none;
   max-width: fit-content;
   letter-spacing: 0.1rem;
-  text-decoration: underline #A50;
+  text-decoration: underline #a50;
   font-size: 1.2rem;
-  }
+}
 
 a:hover {
-    color: #FFF;
-    text-decoration: none;
-  }
+  color: #fff;
+  text-decoration: none;
+}
 
-h7, .h7 {
+h7,
+.h7 {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
   white-space: nowrap;
   padding-left: 0.4rem;
-  color: #868BA1;
+  color: #868ba1;
   font-size: 0.7rem;
   text-decoration: none;
 }
 h7 {
-  color: #FFF;
+  color: #fff;
 }
 .right {
   margin-left: 30%;
@@ -207,7 +218,8 @@ h7 {
   margin: 0;
 }
 
-.inlineH h3,h4 {
+.inlineH h3,
+h4 {
   font-size: 1.2rem;
 }
 
@@ -234,7 +246,6 @@ h7 {
   align-items: flex-start;
   width: 100%;
   height: auto;
-  
 
   padding: 1rem;
 
@@ -245,7 +256,7 @@ h7 {
   background: url("background.jpg") bottom center;
   background-size: cover;
   background-attachment: fixed;
-  background-repeat: repeat
+  background-repeat: repeat;
 }
 .UserView {
   background: url("backgrounduser.jpg") top center;
@@ -264,11 +275,11 @@ h7 {
   border-radius: 0.6rem;
   max-width: 96vw;
   overflow: hidden;
-  background-image: linear-gradient(165deg , #343A40, #222425);
+  background-image: linear-gradient(165deg, #343a40, #222425);
   padding: 0.25rem;
 
   text-align: center;
-  color: #FFA500;
+  color: #ffa500;
   font-size: 1.2rem;
   font-weight: 700;
 
@@ -287,15 +298,15 @@ h7 {
 .Banner li {
   display: inline-block;
   vertical-align: middle;
-  padding-left: .8rem;
-  padding-right: .8rem;
+  padding-left: 0.8rem;
+  padding-right: 0.8rem;
 }
 .Banner .version {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
   white-space: nowrap;
   display: inline-block;
   padding-left: 0.1rem;
-  color: #FFF;
+  color: #fff;
   font-size: 0.7rem;
   text-decoration: none;
   position: absolute;
@@ -325,7 +336,7 @@ h7 {
 */
 /*loader*/
 #ring {
-  border: 20px solid #343A40;
+  border: 20px solid #343a40;
   position: absolute;
   left: 45%;
   border-radius: 50%;
@@ -344,13 +355,17 @@ h7 {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .MessageZero,
-  .MessageSuite {
-  background-image: linear-gradient(165deg,#343A40, #222425);
+.MessageSuite {
+  background-image: linear-gradient(165deg, #343a40, #222425);
   font-size: 0.8rem;
   padding-top: 0.4rem;
   padding-left: 0.8rem;
@@ -361,7 +376,7 @@ h7 {
   border-radius: 0.6rem;
   border-bottom: var(--ui-shadow-border);
   box-shadow: var(--ui-shadow);
-/*  position: relative;
+  /*  position: relative;
   Top: 7.3rem;*/
   z-index: 0;
 }
@@ -377,7 +392,7 @@ h7 {
   padding-bottom: 0.15rem;
 }
 .MessageZero:hover > .Title > h1 {
-  color: #FFF;
+  color: #fff;
 }
 .MessageZero:hover {
   opacity: 90%;
@@ -404,32 +419,32 @@ h7 {
   height: 1.7rem;
 }
 .MessageSys {
-    background-image: linear-gradient(165deg,#343a40, #222425);
-    padding-top: 0.4rem;
-    padding-right: 0.6rem;
-    padding-bottom: 0.4rem;
-    padding-left: 0.6rem;
-    margin: 0.2rem;
-    min-width: 21.5rem;
-    width: 21.75rem;
-    border-radius: 0.6rem;
-    border-bottom: var(--ui-shadow-border);
-    box-shadow: var(--ui-shadow);
-    position: relative;
-    Top: 1.5rem;
-    z-index: 0;
-  }
+  background-image: linear-gradient(165deg, #343a40, #222425);
+  padding-top: 0.4rem;
+  padding-right: 0.6rem;
+  padding-bottom: 0.4rem;
+  padding-left: 0.6rem;
+  margin: 0.2rem;
+  min-width: 21.5rem;
+  width: 21.75rem;
+  border-radius: 0.6rem;
+  border-bottom: var(--ui-shadow-border);
+  box-shadow: var(--ui-shadow);
+  position: relative;
+  top: 1.5rem;
+  z-index: 0;
+}
 .MessageSys td {
-  color: #FFA500
+  color: #ffa500;
 }
 .MessageSys:hover {
   opacity: 90%;
 }
 .MessageSys:hover > .Title > h1 {
-  color: #FFF;
+  color: #fff;
 }
 .MessageSuite > .Title > h1,
-  .MessageSys > .Title > h1  {
+.MessageSys > .Title > h1 {
   font-size: 2.2rem;
   padding-bottom: 0.15rem;
 }
@@ -439,41 +454,41 @@ h7 {
 }
 
 .MessageSuite:hover > .Title > h1 {
-  color: #FFF;
+  color: #fff;
 }
 
-  .MessageLicence {
-    background-image: linear-gradient(#343A40, #222425);
-    padding-top: 0.4rem;
-    padding-right: 0.6rem;
-    padding-bottom: 0.4rem;
-    padding-left: 0.6rem;
-    margin: 0.2rem;
-    left: 1rem;
-    right: 1rem;
-    min-width: 21.5rem;
-    max-width: 95vw;
-    max-height: 75vh;
-    border-radius: 0.6rem;
-    border-bottom: var(--ui-shadow-border);
-    box-shadow: var(--ui-shadow);
-    position: absolute;
-    overflow-y: auto;
-    Top: 8rem;
-    z-index: 0;
-    white-space: pre-line;
-    }
+.MessageLicence {
+  background-image: linear-gradient(#343a40, #222425);
+  padding-top: 0.4rem;
+  padding-right: 0.6rem;
+  padding-bottom: 0.4rem;
+  padding-left: 0.6rem;
+  margin: 0.2rem;
+  left: 1rem;
+  right: 1rem;
+  min-width: 21.5rem;
+  max-width: 95vw;
+  max-height: 75vh;
+  border-radius: 0.6rem;
+  border-bottom: var(--ui-shadow-border);
+  box-shadow: var(--ui-shadow);
+  position: absolute;
+  overflow-y: auto;
+  top: 8rem;
+  z-index: 0;
+  white-space: pre-line;
+}
 ol {
   margin-left: 2rem;
 }
 .MessageLicence li {
-  color: #868BA1;
+  color: #868ba1;
 }
 
 .MessageLicence p {
   margin: 0.2rem 0.2rem;
   padding: 0.15rem;
-  color: #868BA1;
+  color: #868ba1;
 }
 
 .MessageConfirm .form-group {
@@ -510,12 +525,12 @@ ol {
 
 /* Only change label color when hovering over the form-group */
 .MessageConfirm .form-group:hover label {
-  color: #FFF;
+  color: #fff;
 }
 
 /* Rest of MessageConfirm styles */
 .MessageConfirm {
-  background-image: linear-gradient(170deg,#343A40, #222425);
+  background-image: linear-gradient(170deg, #343a40, #222425);
   font-size: 0.8rem;
   padding-top: 0.4rem;
   padding-left: 0.8rem;
@@ -528,7 +543,7 @@ ol {
   border-bottom: var(--ui-shadow-border);
   box-shadow: var(--ui-shadow);
   position: absolute;
-  Top: 7.5rem;
+  top: 7.5rem;
   z-index: 0;
   white-space: pre-line;
   opacity: 97%;
@@ -545,7 +560,7 @@ ol {
 }
 
 .MessageConfirm:hover > .Title > h1 {
-  color: #FFF;
+  color: #fff;
 }
 
 /* Input field hover effects */
@@ -554,16 +569,16 @@ ol {
   margin-bottom: 0.2rem;
 }
 
-.MessageConfirm input[type=text] {
+.MessageConfirm input[type="text"] {
   display: block;
   margin-bottom: 0.8rem;
 }
 
 /* Only change label color when hovering over its associated input */
-.MessageConfirm input[type=text]:hover + label,
-.MessageConfirm input[type=text]:focus + label,
+.MessageConfirm input[type="text"]:hover + label,
+.MessageConfirm input[type="text"]:focus + label,
 .MessageConfirm label:hover {
-  color: #FFF;
+  color: #fff;
 }
 
 .MessageConfirm .Details {
@@ -577,7 +592,7 @@ ol {
 
 .MessageConfirm h2 {
   word-break: break-word;
-  color: #A50;
+  color: #a50;
   font-size: 0.95rem;
   text-transform: none;
   width: 95%;
@@ -598,7 +613,6 @@ ol {
 
 table {
   width: 98%;
-  
 }
 
 th {
@@ -608,9 +622,8 @@ th {
   font-size: 1.2rem;
   padding: 0;
   margin: 0;
-  color: #868BA1;
+  color: #868ba1;
   border-bottom: 1px solid;
-
 }
 
 tr {
@@ -620,7 +633,7 @@ td {
   height: 1.2rem;
   vertical-align: middle;
   word-break: break-word;
-  color: #A50;
+  color: #a50;
   font-size: 0.95rem;
   text-transform: none;
   border-bottom: 1px solid;
@@ -633,14 +646,14 @@ span {
 }
 
 span.Details {
-  margin-bottom: .8rem;
+  margin-bottom: 0.8rem;
   display: inline-block;
 }
 
 .nowrap {
   white-space: pre-wrap;
   margin-left: 0.5rem;
-  color: #FFF;
+  color: #fff;
 }
 
 .NavButton {
@@ -656,7 +669,7 @@ span.Details {
   background: #252a2e;
 
   border-radius: 0.6rem;
-  border: 0.1rem solid #FFA500;
+  border: 0.1rem solid #ffa500;
 
   font-size: 1.1rem;
   font-weight: lighter;
@@ -667,18 +680,18 @@ span.Details {
 }
 
 .NavButton:hover {
-  background: #FFA500;
+  background: #ffa500;
   border: 0.1rem solid #fff;
   color: #000;
 }
 
 .disabled {
   pointer-events: none;
-  text-decoration: line-through;  
+  text-decoration: line-through;
 }
 
 button {
-  display:flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -689,7 +702,7 @@ button {
   background: #252a2e;
 
   border-radius: 0.6rem;
-  border: 0.1rem solid #FFA500;
+  border: 0.1rem solid #ffa500;
 
   font-size: 1.1rem;
   font-weight: lighter;
@@ -703,8 +716,8 @@ button {
   box-shadow: var(--ui-shadow);
 }
 button:hover {
-  background: #FFA500;
-  border: 0.1rem solid #FFF;
+  background: #ffa500;
+  border: 0.1rem solid #fff;
   color: #000;
   cursor: pointer;
 }
@@ -714,7 +727,7 @@ button:hover {
   font-size: large;
   padding: 0;
   margin: 0;
-  color: #868BA1;
+  color: #868ba1;
   list-style-type: none;
 }
 
@@ -749,28 +762,27 @@ button:hover {
 }
 
 details {
-    background-image: linear-gradient(170deg,#343A40, #222425);
-    padding: 0 var(--padding);
-    margin: 9rem 0.2rem 0.2rem 0.2rem;
-    min-width: 21.5rem;
-    width: max-content;
-    border-radius: 0.6rem;
-    border-bottom: var(--ui-shadow-border);
-    box-shadow: var(--ui-shadow);
-    /*position: absolute;
+  background-image: linear-gradient(170deg, #343a40, #222425);
+  padding: 0 var(--padding);
+  margin: 9rem 0.2rem 0.2rem 0.2rem;
+  min-width: 21.5rem;
+  width: max-content;
+  border-radius: 0.6rem;
+  border-bottom: var(--ui-shadow-border);
+  box-shadow: var(--ui-shadow);
+  /*position: absolute;
     top: 34rem;*/
-    z-index: 0;
-    color: #868BA1;
-
-  }
+  z-index: 0;
+  color: #868ba1;
+}
 details[open] {
   padding-bottom: var(--padding);
   /*background: #2e5050;*/
   opacity: 98%;
-   
 }
-details[open] h2 , details[open] .h1 {
-  color: #FFF;
+details[open] h2,
+details[open] .h1 {
+  color: #fff;
   /*font-style: oblique;*/
 }
 details > summary {
@@ -800,19 +812,19 @@ details > summary::-webkit-details-marker {
 }
 
 .MessageZero:hover .attention {
-    color: #cf332a; 
+  color: #cf332a;
 }
 
 *.icon-colour {
-  color: #868BA1;
-} 
+  color: #868ba1;
+}
 .wrapper {
   opacity: 20%;
-} 
+}
 .wrapper:hover {
   opacity: 100%;
 }
-input[type=checkbox]{
+input[type="checkbox"] {
   height: 0;
   width: 0;
   visibility: hidden;
@@ -823,7 +835,7 @@ input[type=checkbox]{
   text-indent: -9999px;
   width: 2.5rem;
   height: 1.5rem;
-  background: #A50;
+  background: #a50;
   display: inline-block;
   border-radius: 1.5rem;
   position: relative;
@@ -831,13 +843,13 @@ input[type=checkbox]{
 }
 
 .toggle:after {
-  content: '';
+  content: "";
   position: absolute;
   top: 0.15rem;
   left: 0.1rem;
   width: 1.2rem;
   height: 1.2rem;
-  background: #343A40;
+  background: #343a40;
   border-radius: 0.6rem;
   transition: 0.3s;
 }
@@ -861,8 +873,8 @@ footer {
   position: fixed;
   bottom: 0;
   z-index: 3;
-  background-image: linear-gradient(to bottom right , #343A40, #2224255b);
-  height: min-content;  
+  background-image: linear-gradient(to bottom right, #343a40, #2224255b);
+  height: min-content;
 }
 
 .ScrollableContent {
@@ -961,13 +973,13 @@ footer {
 .nav-item {
   display: flex;
   align-items: center;
-  color: #868BA1;
+  color: #868ba1;
   text-decoration: none;
   font-size: 1.2rem;
 }
 
 .nav-item:hover {
-  color: #FFF;
+  color: #fff;
 }
 
 .MessageConfirm .tls-group {
@@ -992,7 +1004,7 @@ footer {
   margin-bottom: 0.8rem;
 }
 
-.inlineH h51, 
+.inlineH h51,
 .inlineH h31 {
   display: inline-block;
   margin: 0;
